@@ -42,10 +42,10 @@ npx skills add full-stack-skills/nodejs-skills --skill <skill-name>
 
 | 技能 | 描述 |
 |------|------|
-| `express` | Provides comprehensive guidance for Express.js framework including routing, middleware, request handling, templating,... |
-| `fastify` | Provides comprehensive guidance for Fastify framework including routing, plugins, schemas, hooks, and performance opt... |
-| `koa` | Provides comprehensive guidance for Koa.js framework including middleware, context, async/await patterns, and applica... |
-| `nestjs` | Provides comprehensive guidance for NestJS using the official documentation. Use when the user asks about NestJS arch... |
+| `nodejs-express` | Provides comprehensive guidance for Express.js framework including routing, middleware, request handling, templating,... |
+| `nodejs-fastify` | Provides comprehensive guidance for Fastify framework including routing, plugins, schemas, hooks, and performance opt... |
+| `nodejs-koa` | Provides comprehensive guidance for Koa.js framework including middleware, context, async/await patterns, and applica... |
+| `nodejs-nestjs` | Provides comprehensive guidance for NestJS using the official documentation. Use when the user asks about NestJS arch... |
 
 ## 🤖 支持的智能体
 

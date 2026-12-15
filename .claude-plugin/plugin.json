@@ -10,9 +10,9 @@
   "repository": "https://github.com/full-stack-skills/nodejs-skills",
   "source": "./",
   "skills": [
-    "./skills/express",
-    "./skills/fastify",
-    "./skills/koa",
-    "./skills/nestjs"
+    "./skills/nodejs-express",
+    "./skills/nodejs-fastify",
+    "./skills/nodejs-koa",
+    "./skills/nodejs-nestjs"
   ]
 }

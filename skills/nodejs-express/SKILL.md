@@ -1,5 +1,5 @@
 ---
-name: express
+name: nodejs-express
 description: Provides comprehensive guidance for Express.js framework including routing, middleware, request handling, templating, and API development. Use when the user asks about Express, needs to create Express applications, set up routes, implement middleware, or build REST APIs.
 license: Apache-2.0
 ---
